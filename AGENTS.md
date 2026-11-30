@@ -175,6 +175,31 @@ Write every commit as `decryptus <decryptus@users.noreply.github.com>`, as both 
 - Preserve adequate touch targets, contrast and visible focus. Check the
   resulting buttons and menu at phone widths and with enlarged text.
 
+## Merging authorized work
+
+- Owner decision, November 30, 2026: for work the user requested or already
+  authorized, review the final diff and merge once the required CI checks pass,
+  without asking the user to say "merge" again. The agent performs the code review;
+  a separate owner review is not required by these instructions.
+- Verify checks against the current PR head. If a change legitimately has no CI
+  checks, perform the relevant validation and merge without inventing a CI gate.
+  Missing expected checks, pending or failed checks are not a passing result.
+- Respect GitHub branch protections, required external reviews, merge queues and
+  the repository's merge strategy. Never bypass them, dismiss a blocking review
+  or disable checks to obtain a merge.
+- Fix routine failures within the authorized scope and rerun affected checks.
+  Ask for a decision only for an unresolved blocker, a scope change or a material
+  risk that is not already covered by the user's authorization. Respect an
+  explicit request to pause or to obtain approval before merging.
+- After merging, report the PR/commit and validation result in the conversation;
+  do not send an extra approval request for the completed merge.
+- This permission covers merging only. Releases (including candidates), store
+  submissions, deployments and infrastructure-batch execution remain subject to
+  their existing authorization and qualification requirements. Reuse applicable
+  authorization already given; do not request it again. An automatic merge is
+  not a new authorization for these operations. Before merging, account for
+  automatic publication/deployment triggers and obtain any missing authorization.
+
 ## English source language and translation gates (where applicable)
 
 - English is the authoritative source language for interface messages, keys,
